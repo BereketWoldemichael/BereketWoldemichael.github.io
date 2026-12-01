@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bereket Woldemichael</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@600;900&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  personal portfolio in the style Bereket pointed to: dark slate frame, white paper panel
+   IDEA   a printed portfolio folder: dark cover with portrait, then a white two-column sheet
+   PICTURE round portrait on the cover; small drawn banners (San Jose, Santa Cruz, work, code) atop each section
+   COLOUR slate #1f2633 ground, white panel, ink #1f2633, gray tab bar #3d4450, accent gold #f2b33d
+   TYPE   Source Sans 3 900 caps headings + Merriweather body
+   LAYOUT centered cover; panel 2x2 grid of sections with a full-width contact row; one column below 760px */
+:root{--bg:#1f2633;--ink:#1f2633;--soft:#5b6270;--line:#e4e6ea;--paper:#fff;--bar:#3d4450;--gold:#f2b33d}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/2 Merriweather,Georgia,serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:"Source Sans 3",system-ui,sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:.08em;line-height:1.15;margin:0}
+.cover{text-align:center;color:#fff;padding:clamp(48px,8vw,110px) 16px clamp(40px,6vw,80px)}
+.cover h1{font-size:clamp(30px,5vw,52px);text-wrap:balance;max-width:18em;margin:0 auto}
+.cover h1 span{display:block;font-size:.55em;letter-spacing:.14em;color:#c9ced8;margin-top:12px}
+.photo{width:clamp(180px,24vw,240px);aspect-ratio:1;border-radius:50%;object-fit:cover;display:block;margin:36px auto 28px;border:6px solid rgba(255,255,255,.12)}
+.cover p{max-width:40em;margin:0 auto;color:#d6dae2;font-size:16px}
+.cover .btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 30px;border:3px solid #fff;color:#fff;text-decoration:none;font:900 14px "Source Sans 3",sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.btn:hover,.btn:focus-visible{background:#fff;color:var(--bg);outline:none}
+.btn.gold{border-color:var(--gold);color:var(--gold)}
+.btn.gold:hover,.btn.gold:focus-visible{background:var(--gold);color:var(--bg)}
+.panel{max-width:1160px;margin:0 auto clamp(40px,6vw,80px);background:var(--paper);margin-inline:max(16px,calc((100% - 1160px)/2))}
+.bar{display:flex;align-items:stretch;justify-content:space-between;background:var(--bar);position:sticky;top:0;z-index:3}
+.bar .tab{background:#e8e9ec;color:var(--ink);padding:14px 30px;font:900 13px "Source Sans 3",sans-serif;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;display:flex;align-items:center}
+.bar nav{display:flex;align-items:center;gap:4px;padding-right:12px;flex-wrap:wrap}
+.bar nav a{display:inline-flex;width:44px;height:44px;align-items:center;justify-content:center;color:#fff}
+.bar nav a:hover,.bar nav a:focus-visible{color:var(--gold);outline:none}
+.bar svg{width:20px;height:20px;fill:currentColor}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.sec{padding:clamp(28px,5vw,60px) clamp(20px,5vw,64px);border-bottom:1px solid var(--line)}
+.grid .sec:nth-child(odd){border-right:1px solid var(--line)}
+.sec h2{font-size:clamp(22px,2.6vw,28px);text-align:center;margin-bottom:28px}
+.banner{width:100%;aspect-ratio:16/9;display:block;margin-bottom:28px}
+.sec p{margin:0 0 18px;text-align:justify;hyphens:auto}
+.item{margin:0 0 26px}
+.item h3{font-size:16px;letter-spacing:.06em;text-transform:none;font-weight:900}
+.item .when{font:600 14px "Source Sans 3",sans-serif;color:var(--soft);letter-spacing:.04em;margin:2px 0 6px}
+.item ul{margin:0;padding-left:20px;font-size:15px;line-height:1.85}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 24px}
+.chip{font:600 14px "Source Sans 3",sans-serif;border:1.5px solid var(--ink);padding:3px 12px;white-space:nowrap}
+.proj{border-left:4px solid var(--gold);padding-left:16px;margin-bottom:22px}
+.proj h3{font-size:17px;letter-spacing:.06em}
+.proj p{text-align:left;font-size:15px;line-height:1.85;margin:4px 0 0}
+.press{display:block;background:#f6f6f8;border:1px solid var(--line);padding:16px 20px;text-decoration:none;margin-top:8px;font-size:15px;line-height:1.7}
+.press b{font-family:"Source Sans 3",sans-serif;font-weight:900;letter-spacing:.06em;text-transform:uppercase;font-size:13px;display:block;color:var(--soft)}
+.press:hover,.press:focus-visible{border-color:var(--ink);outline:none}
+.contact{text-align:center;border-bottom:0}
+.contact p{text-align:center;max-width:36em;margin-inline:auto}
+.contact .btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:10px}
+.contact .btn{border-color:var(--ink);color:var(--ink)}
+.contact .btn:hover,.contact .btn:focus-visible{background:var(--ink);color:#fff}
+.mail{font:600 17px "Source Sans 3",sans-serif;letter-spacing:.03em;margin-top:18px}
+footer{text-align:center;color:#9aa1ad;font:600 14px "Source Sans 3",sans-serif;letter-spacing:.06em;padding:0 16px 48px}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.grid .sec:nth-child(odd){border-right:0}.sec p{text-align:left}.bar .tab{padding:12px 18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="cover">
+  <h1>Bereket Woldemichael<span>Computer Science · UC Santa Cruz</span></h1>
+  <img class="photo" src="headshot.jpg" alt="Portrait of Bereket Woldemichael" width="240" height="240">
+  <p>Hi, nice to meet you! I'm Bereket Woldemichael, a second-year, first-generation computer science student at the University of California, Santa Cruz (class of 2028). I was born in Addis Ababa, Ethiopia, and I want to build technology that empowers underserved communities.</p>
+  <div class="btns">
+    <a class="btn" href="#portfolio">Continue</a>
+    <a class="btn gold" href="https://www.linkedin.com/in/bereket-woldemichael" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</header>
+
+<main class="panel" id="portfolio">
+  <div class="bar">
+    <a class="tab" href="#portfolio">Portfolio</a>
+    <nav aria-label="Links">
+      <a href="https://www.linkedin.com/in/bereket-woldemichael" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>
+      <a href="https://github.com/BereketWoldemichael" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.4 18.3 4.7 18.3 4.7c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg></a>
+      <a href="#contact" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M2 5h20v14H2zm2 2v.5l8 5 8-5V7zm16 2.8-8 5-8-5V17h16z"/></svg></a>
+    </nav>
+  </div>
+
+  <div class="grid">
+    <section class="sec" id="background">
+      <h2>Background</h2>
+      <svg class="banner" viewBox="0 0 480 270" role="img" aria-label="San Jose skyline at dusk">
+        <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c3a58"/><stop offset="1" stop-color="#f2b33d"/></linearGradient></defs>
+        <rect width="480" height="270" fill="url(#sky)"/>
+        <circle cx="360" cy="190" r="42" fill="#ffd98a" opacity=".9"/>
+        <path d="M0 210 Q120 170 240 200 T480 190 V270 H0Z" fill="#6b5a7a" opacity=".55"/>
+        <g fill="#1f2633"><rect x="30" y="170" width="40" height="100"/><rect x="80" y="130" width="34" height="140"/><rect x="122" y="150" width="46" height="120"/><rect x="176" y="100" width="38" height="170"/><rect x="222" y="140" width="52" height="130"/><rect x="282" y="120" width="30" height="150"/><rect x="320" y="160" width="60" height="110"/><rect x="388" y="135" width="36" height="135"/><rect x="430" y="175" width="50" height="95"/></g>
+        <g fill="#ffd98a" opacity=".75"><rect x="186" y="115" width="6" height="8"/><rect x="198" y="135" width="6" height="8"/><rect x="90" y="150" width="6" height="8"/><rect x="232" y="160" width="6" height="8"/><rect x="398" y="150" width="6" height="8"/><rect x="290" y="140" width="6" height="8"/></g>
+      </svg>
+      <p>I was born in Addis Ababa, Ethiopia, and moved to the U.S. when I was around six years old. Growing up in a country with limited resources, I saw firsthand how that shaped the lives of people in my community. Coming to America, I saw how technology, used the right way, can take on those same challenges: improving access to education and healthcare and creating economic opportunity.</p>
+      <p>That's why I chose computer science. I want to build solutions that empower underserved communities and bridge technology gaps, especially in regions affected by conflict and poverty.</p>
+      <p>I grew up in San Jose and I'm the first in my family to go to college. I was named one of the first recipients of the Sabatte Family Scholarship, a full-ride scholarship for first-generation students at UC Santa Cruz, which let me fully commit to computer science and think bigger.</p>
+      <p>I got into tech early. In high school I spent summers in the SMASH STEM program at UC Berkeley, where my team built an app for students from low-income communities and placed third in the site competition. One day I want to start my own company.</p>
+      <a class="press" href="https://lookout.co/uc-santa-cruz-students-talk-about-impact-of-full-ride-scholarships-from-historic-alumnus-gift/story" target="_blank" rel="noopener"><b>In the news · Lookout Santa Cruz, Oct 2024</b>UC Santa Cruz students talk about the impact of full-ride scholarships from a historic alumnus gift →</a>
+    </section>
+
+    <section class="sec" id="education">
+      <h2>Education</h2>
+      <svg class="banner" viewBox="0 0 480 270" role="img" aria-label="Redwoods above the Santa Cruz coast">
+        <defs><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe3f2"/><stop offset="1" stop-color="#e9f5fa"/></linearGradient></defs>
+        <rect width="480" height="270" fill="url(#sea)"/>
+        <path d="M0 175 H480 V270 H0Z" fill="#2f7fa8"/>
+        <path d="M0 190 Q60 184 120 192 T240 190 T360 192 T480 188" stroke="#e9f5fa" stroke-width="3" fill="none" opacity=".7"/>
+        <path d="M0 215 Q160 196 300 222 T480 210 V270 H0Z" fill="#c9a66b"/>
+        <g id="tree"><rect x="-4" y="-10" width="8" height="40" fill="#5a3825"/><path d="M0 -120 L26 -10 H-26Z" fill="#1f5135"/><path d="M0 -120 L26 -10 H0Z" fill="#163d28"/></g>
+        <use href="#tree" x="40" y="240"/><use href="#tree" x="78" y="252" transform="scale(1)"/><use href="#tree" x="410" y="236"/><use href="#tree" x="448" y="250"/><use href="#tree" x="372" y="258"/>
+        <text x="240" y="92" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="900" font-size="34" letter-spacing="4" fill="#1f2633">UC SANTA CRUZ</text>
+        <text x="240" y="124" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="17" letter-spacing="3" fill="#1f2633">B.S. COMPUTER SCIENCE · 2028</text>
+      </svg>
+      <p><b>University of California, Santa Cruz</b>: B.S. in Computer Science, September 2024 to June 2028. GPA 3.85.</p>
+      <p>I'm a Regents Scholar and a member of the first class of Sabatte Family Scholars. My coursework so far has taken me from probability and statistics into how computers actually work:</p>
+      <div class="item"><ul>
+        <li><b>CSE 130</b> Principles of Computer Systems Design</li>
+        <li><b>CSE 120</b> Computer Architecture (RISC-V assembly)</li>
+        <li><b>CSE 107</b> Probability and Statistics for Engineers</li>
+        <li><b>NVIDIA</b> Introduction to CUDA and GPU programming</li>
+      </ul></div>
+      <p>Outside class I'm a Career Prep Fellow with Management Leadership for Tomorrow (MLT) in the software engineering track, and a ColorStack Fellow.</p>
+    </section>
+
+    <section class="sec" id="experience">
+      <h2>Work Experience</h2>
+      <svg class="banner" viewBox="0 0 480 270" role="img" aria-label="Laptop showing code">
+        <rect width="480" height="270" fill="#1f2633"/>
+        <rect x="110" y="50" width="260" height="160" rx="10" fill="#3d4450"/>
+        <rect x="122" y="62" width="236" height="136" fill="#0f141d"/>
+        <path d="M80 210 H400 L420 228 H60Z" fill="#c9ced8"/>
+        <g font-family="monospace" font-size="13"><text x="134" y="88" fill="#f2b33d">def</text><text x="166" y="88" fill="#e9ecf2">build(idea):</text><text x="150" y="110" fill="#8fb8ff">plan</text><text x="186" y="110" fill="#e9ecf2">= design(idea)</text><text x="150" y="132" fill="#8fb8ff">app</text><text x="180" y="132" fill="#e9ecf2">= ship(plan)</text><text x="150" y="154" fill="#f2b33d">return</text><text x="204" y="154" fill="#e9ecf2">impact(app)</text></g>
+        <rect x="150" y="166" width="10" height="16" fill="#f2b33d"/>
+      </svg>
+      <div class="item"><h3>Software Engineering Intern · HealthArk Innovations</h3><div class="when">June 2026 – present</div>
+        <ul><li>Writing production software as part of the engineering team at a health-tech company.</li></ul></div>
+      <div class="item"><h3>Residential Assistant &amp; Tutor · SMASH at UC Berkeley</h3><div class="when">June 2026 – present · Berkeley, CA</div>
+        <ul><li>Support a computer science program teaching HTML, CSS and Python.</li><li>Help scholars during class and taught a small lecture.</li><li>Make sure scholars get to events safely and on time.</li></ul></div>
+      <div class="item"><h3>Career Prep Fellow · Management Leadership for Tomorrow</h3><div class="when">Nov 2025 – present</div>
+        <ul><li>Selected as 1 of 1,000 students nationwide for an 18-month software engineering fellowship focused on advanced technical training and professional development.</li><li>Previously an MLT Ascend Scholar (from July 2024), with monthly one-on-one coaching.</li></ul></div>
+      <div class="item"><h3>Software Engineering Intern · SMASH at UC Berkeley</h3><div class="when">High school summers, 2020 – 2023</div>
+        <ul><li>Worked 40 hours a week with a team of students, guided by professional engineers and Berkeley professors.</li><li>Built ThriveAhead, an app giving students from low-income communities academic and financial support through college. Placed 3rd in the SMASH site competition.</li><li>Used Python, machine learning models and AI on social-impact projects.</li></ul></div>
+    </section>
+
+    <section class="sec" id="projects">
+      <h2>Skills and Projects</h2>
+      <svg class="banner" viewBox="0 0 480 270" role="img" aria-label="Stacked app windows with a chart">
+        <rect width="480" height="270" fill="#f2b33d"/>
+        <g transform="translate(60 40)"><rect width="230" height="150" rx="10" fill="#1f2633"/><circle cx="18" cy="16" r="5" fill="#ff6b6b"/><circle cx="34" cy="16" r="5" fill="#ffd98a"/><circle cx="50" cy="16" r="5" fill="#7ad38b"/>
+          <g fill="#8fb8ff"><rect x="24" y="110" width="22" height="24"/><rect x="58" y="88" width="22" height="46"/><rect x="92" y="70" width="22" height="64"/><rect x="126" y="96" width="22" height="38"/><rect x="160" y="52" width="22" height="82" fill="#f2b33d"/></g></g>
+        <g transform="translate(220 100)"><rect width="200" height="130" rx="10" fill="#fff"/><rect x="18" y="22" width="110" height="10" rx="5" fill="#1f2633"/><rect x="18" y="44" width="160" height="8" rx="4" fill="#c9ced8"/><rect x="18" y="62" width="140" height="8" rx="4" fill="#c9ced8"/><rect x="18" y="80" width="150" height="8" rx="4" fill="#c9ced8"/><rect x="18" y="100" width="64" height="18" rx="9" fill="#1f2633"/></g>
+      </svg>
+      <div class="chips"><span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">C</span><span class="chip">C++</span><span class="chip">CUDA</span><span class="chip">RISC-V</span><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">MongoDB</span><span class="chip">HTML / CSS</span><span class="chip">Machine learning</span><span class="chip">Git &amp; Linux</span></div>
+      <div class="proj"><h3>LedgerMind</h3><p>A full-stack personal finance app. Users upload bank CSV statements; a Python microservice parses Chase, Bank of America and Wells Fargo exports and auto-categorizes transactions, a Node/Express API on MongoDB handles budgets and alerts, and AI spending insights come from the Claude API through the backend.</p></div>
+      <div class="proj"><h3>CourtIQ</h3><p>An analytics website for NBA and NCAA basketball that brings player and team stats together in one place to explore and compare.</p></div>
+      <div class="proj"><h3>ThriveAhead</h3><p>A team app built at SMASH Berkeley that connects students from low-income communities with academic and financial resources to get to and through college. 3rd place, SMASH site competition.</p></div>
+      <p style="text-align:left"><a href="https://github.com/BereketWoldemichael" target="_blank" rel="noopener"><b>See my code on GitHub →</b></a></p>
+    </section>
+  </div>
+
+  <section class="sec contact" id="contact">
+    <h2>Get in Touch</h2>
+    <p>I'm looking for Summer 2027 software engineering internships, especially in AI/ML and systems. I'd love to hear from you.</p>
+    <div class="mail">bwoldemichael18@gmail.com</div>
+    <div class="btns">
+      <a class="btn" href="mailto:bwoldemichael18@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/bereket-woldemichael" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/BereketWoldemichael" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
+</main>
+<footer>© 2026 Bereket Woldemichael</footer>
+</body>
+</html>
