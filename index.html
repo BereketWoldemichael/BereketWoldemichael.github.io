@@ -211,7 +211,7 @@ footer{text-align:center;color:var(--soft);font-size:14px;padding:40px 24px 48px
   <section id="projects">
     <p class="eyebrow">// Projects</p>
     <h2>Things I've built</h2>
-    <p class="intro">Every project below is open source on GitHub, with automated tests and a README that explains how it works.</p>
+    <p class="intro">Every project below is open source with automated tests. kvstore, VerseLab and LedgerMind run live in your browser, no install needed.</p>
 
     <article class="feature">
       <div class="body">
@@ -225,11 +225,12 @@ footer{text-align:center;color:var(--soft);font-size:14px;padding:40px 24px 48px
         </div>
         <ul>
           <li><b>Thread pool</b> with a mutex + condition-variable work queue; shards guarded by <code>shared_mutex</code> so reads run in parallel.</li>
-          <li><b>Write-ahead log</b> replayed on startup survives crashes, detects torn records, and compacts with an atomic <code>rename()</code>.</li>
+          <li><b>Write-ahead log</b> replayed on startup survives crashes, cuts off records torn mid-write, and compacts with an atomic <code>rename()</code>.</li>
+          <li>Compiled to <b>WebAssembly</b> (47 KB) for a browser playground where you can crash it and watch the log replay.</li>
           <li>Unit, crash-recovery and concurrency tests run under <b>ThreadSanitizer</b> in CI; custom load-testing tool measures p50/p99 latency.</li>
         </ul>
         <div class="tags"><span class="tag">C++17</span><span class="tag">POSIX sockets</span><span class="tag">multithreading</span><span class="tag">TSan</span><span class="tag">GitHub Actions</span></div>
-        <div class="links"><a href="https://github.com/BereketWoldemichael/kvstore" target="_blank" rel="noopener">View code ↗</a></div>
+        <div class="links"><a href="kvstore/" target="_blank" rel="noopener">Try it live ↗</a><a href="https://github.com/BereketWoldemichael/kvstore" target="_blank" rel="noopener">View code ↗</a></div>
       </div>
       <div class="media">
         <div class="term" aria-label="Example kvstore session">
@@ -267,9 +268,9 @@ GET artist
       <article class="card">
         <span class="kind">Full-stack · Microservices</span>
         <h3>LedgerMind</h3>
-        <p>A personal finance app: upload a bank statement and it categorizes every transaction, tracks budgets, sends alerts at 80% and 100%, and uses the Claude API to explain your spending.</p>
-        <div class="tags"><span class="tag">React</span><span class="tag">Node/Express</span><span class="tag">MongoDB</span><span class="tag">FastAPI</span><span class="tag">JWT</span><span class="tag">Docker</span></div>
-        <div class="links"><a href="https://github.com/BereketWoldemichael/ledgermind" target="_blank" rel="noopener">View code ↗</a></div>
+        <p>A personal finance app: import bank statements, and a from-scratch <b style="color:var(--text)">Naive Bayes classifier</b> categorizes merchants the keyword rules miss (38% → 58% accuracy on merchants it never saw). Also tracks budgets, net worth over time, and AI insights from the Claude API.</p>
+        <div class="tags"><span class="tag">React</span><span class="tag">Node/Express</span><span class="tag">MongoDB</span><span class="tag">Python</span><span class="tag">ML</span><span class="tag">JWT</span></div>
+        <div class="links"><a href="ledgermind/" target="_blank" rel="noopener">Try it live ↗</a><a href="https://github.com/BereketWoldemichael/ledgermind" target="_blank" rel="noopener">View code ↗</a></div>
       </article>
       <article class="card">
         <span class="kind">Full-stack · Data + 3D</span>
