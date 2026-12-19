@@ -42,7 +42,7 @@ h1,h2,h3{font-family:var(--head);margin:0;line-height:1.1;letter-spacing:-.01em}
 .status{display:inline-flex;align-items:center;gap:10px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;font-size:14px;color:var(--soft);background:var(--surface)}
 .status i{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(111,211,154,.18)}
 .hero h1{font-size:clamp(40px,6vw,68px);font-weight:800;margin:22px 0 18px}
-.hero h1 em{font-style:normal;color:var(--gold)}
+.hero .role{font:600 clamp(17px,1.8vw,21px) var(--head);color:var(--gold);margin:-6px 0 18px}
 .hero .lead{font-size:clamp(17px,1.6vw,19px);color:var(--soft);max-width:34em;margin:0 0 30px}
 .hero .lead b{color:var(--text);font-weight:600}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
@@ -181,7 +181,8 @@ footer{text-align:center;color:var(--soft);font-size:14px;padding:40px 24px 48px
   <div class="wrap">
     <div>
       <span class="status"><i></i>Open to Summer 2027 SWE internships · anywhere in the U.S.</span>
-      <h1>Bereket Woldemichael.<br>I build <em>fast systems</em> and full-stack products.</h1>
+      <h1>Bereket Woldemichael</h1>
+      <p class="role">Software Engineer · Computer Science @ UC Santa Cruz</p>
       <p class="lead">Computer science student at <b>UC Santa Cruz</b> (class of 2028, 3.85 GPA) and software engineering intern at <b>HealthArk Innovations</b>. I write multithreaded C++, ship React and Node apps end to end, and study GPU programming with CUDA.</p>
       <div class="btns">
         <a class="btn primary" href="#projects">See my projects</a>
